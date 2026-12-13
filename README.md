@@ -1,4 +1,4 @@
-![alt text](./images/top.svg)
+<!--![alt text](./images/top.svg)
 
 Hey there! I'm **Aditya Singh** 👋  
 I love coding in **JavaScript** and **Python** 🐍. Freelancing keeps me busy, and I occasionally dive into hackathons for that extra thrill.
@@ -33,3 +33,10 @@ I love coding in **JavaScript** and **Python** 🐍. Freelancing keeps me busy, 
 </picture>
 
 <!-- Made with ❤️ using GPRM -->
+
+
+
+# Yo!!!!
+
+### Visitor count
+![Visitor Count](https://count.getloli.com/get/@konhito?theme=rule34)
