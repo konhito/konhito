@@ -39,4 +39,4 @@ I love coding in **JavaScript** and **Python** 🐍. Freelancing keeps me busy, 
 # Building things nobody asked for.
 
 ### Visitor count
-![Visitor Count](https://count.getloli.com/get/@konhito?theme=booru-lewd)
+![Visitor Count](https://count.getloli.com/get/@konhito?theme=cat-girls-yay)
