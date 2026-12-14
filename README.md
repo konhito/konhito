@@ -36,7 +36,11 @@ I love coding in **JavaScript** and **Python** 🐍. Freelancing keeps me busy, 
 
 
 
-# Building things nobody asked for.
+
+> "Do so much work that it would be unreasonable for you to not be successful."
+>
+> — **Alex Hormozi**
+
 
 ### Visitor count
 ![Visitor Count](https://count.getloli.com/get/@konhito?theme=cat-girls-yay)
